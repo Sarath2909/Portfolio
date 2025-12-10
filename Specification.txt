@@ -1,0 +1,27 @@
+HTML TAGS:
+
+<div> used more than 10 times to create different division in the page for proper formatting and adaptability for mobile devices.
+<p> used in index.html and index2.html for creating paragraph.
+<b> bold used to bold some important text's
+<img> used to display a image in the browser
+<a> used to link the four html pages and also browse external links in index4.html
+<h1> used to create header in the four pages
+<button> used for accordion BOOTSTRAP implementation.
+<ul> used for unordered list in the career page
+<li> list tag for unordered list.
+<script> to execute script in index2.html
+<style> used to create a common style tag in head tag for asthetics.
+<footer> used to create footer of the page.
+<link> used to link other style sheet and bootstrap stylesheet.
+
+CSS PROPERTY:
+
+.header used to style a common header for all four pages.
+.footer used to style a common footer for all four pages.
+button,input{} for button in header to have same style.
+.accordion-header used while implementing accordion component of BOOTSTRAP
+.card-body used while implementing card component of BOOTSTRAP
+
+Javasccript & BOOTSTRAP:
+
+used javascript to dynamically open and close a second accordion from the input of first accordion in index2.html. 
